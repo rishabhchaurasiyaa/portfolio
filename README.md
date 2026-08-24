@@ -1,2 +1,12 @@
 # portfolio
-My personal portfolio website — built with HTML, CSS &amp; JavaScript, featuring my projects, skills, and social links.
+
+A personal portfolio page built with HTML and CSS.
+
+## Files
+
+- `index.html` — page structure (about, projects, skills, contact)
+- `style.css` — styling
+
+## Running locally
+
+Open `index.html` in your browser — no build step needed.
